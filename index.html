@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="theme-light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+  <!-- PWA -->
+  <meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#11131B" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Lumina Cards">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon-180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icons/icon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="./assets/icons/icon-512.png">
+
+  <!-- SEO / a11y -->
+  <meta name="description" content="Lumina Cards — estude com flashcards e repetição espaçada, offline e instalável.">
+  <title>Lumina Cards — Estudo com Flashcards</title>
+
+  <!-- Fontes (podem ser trocadas por self-hosted em /assets/fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="./styles/tokens.css">
+  <link rel="stylesheet" href="./styles/base.css">
+  <link rel="stylesheet" href="./styles/components.css">
+
+  <!-- Ícones (Material Symbols) -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+    rel="stylesheet"
+  >
+</head>
+<body>
+  <!-- Skip link para acessibilidade -->
+  <a href="#main" class="skip-link">Pular para o conteúdo</a>
+
+  <!-- App shell: Header + Main + BottomNav -->
+  <div id="app" class="app-shell">
+    <header id="app-header" class="app-header" aria-label="Cabeçalho principal">
+      <!-- Preenchido por src/components/Header.js -->
+    </header>
+
+    <main id="main" class="app-main" tabindex="-1">
+      <!-- ADICIONE ISSO PROVISORIAMENTE -->
+      <div class="stack-lg">
+        <h1>Lumina Cards</h1>
+        <p>Testando o Design System do Módulo 1.</p>
+        <button class="btn btn--primary">Botão Primário</button>
+        <button class="btn btn--ghost">Botão Ghost</button>
+        
+        <div class="card">
+          <span class="badge badge--easy">Fácil</span>
+          <span class="badge badge--medium">Médio</span>
+          <span class="badge badge--hard">Difícil</span>
+        </div>
+      </div>
+      <!-- FIM DO TESTE -->
+      <noscript>...</noscript>
+    </main>
+
+    <nav id="app-bottom-nav" class="app-bottom-nav" aria-label="Navegação inferior">
+      <!-- Preenchido por src/components/BottomNav.js -->
+    </nav>
+  </div>
+
+  <!-- Aviso offline -->
+  <div id="offline-banner" class="offline-banner" role="status" aria-live="polite" hidden>
+    <span class="material-symbols-outlined" aria-hidden="true">cloud_off</span>
+    Você está offline — os cards continuam funcionando.
+  </div>
+
+  <!-- Scripts (módulos ES) -->
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
